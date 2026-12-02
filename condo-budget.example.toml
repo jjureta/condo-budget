@@ -1,0 +1,24 @@
+# Example settings for condo-budget. Copy it next to your GnuCash book as
+# condo-budget.toml and adapt it. Every setting is optional.
+
+# First month of the budget year (or pass --year-start YYYY-MM).
+year_start = 2026-06-01
+
+# Title at the top of the Cash flow sheet.
+title = "Condominium budget and cash flow"
+
+# Output file name, next to the book. Default: budget-YYYY-YYYY.xlsx
+# output = "budget-2026-2027.xlsx"
+
+# Bank accounts to show, in this order, with a short code shown after the name.
+# Default: every account under "Assets" that has transactions, without codes.
+[accounts]
+"Assets:Chequing" = "EOP"
+"Assets:Savings" = "ES 1"
+
+# Display names for GnuCash categories (full account names). Rows follow this
+# order; categories not listed come after, under their GnuCash name.
+[labels]
+"Income:Condo Fees" = "Condo fees"
+"Expenses:Insurance" = "Insurance"
+"Assets:Savings" = "Savings"

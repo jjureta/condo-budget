@@ -1,0 +1,21 @@
+# --- Never commit real financial data ---
+*.gnucash
+*.gnucash.*
+*.xlsx
+*.ods
+*.pdf
+*.csv
+condo-budget.toml
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
